@@ -2,7 +2,16 @@
 
 This page documents plans for the FEMB test stand software.
 
-##Brian's task list:
+##Planned repositories:
+
+- Repo for C code to readout the hardware
+- Repo for essential core python validation code
+- Repo for other python code for testing
+- Repo for LabView DAQ
+
+Make python repositories proper python packages and upload releases to PyPI, to make sure we know what version of the software was used for a test.
+
+##Brian's task list
 
 1. list a few simple “strawman” measurements that can be done with the current test setups to develop the database interface (basic noise or FE-ASIC gain measurements are obvious examples)
 
@@ -19,6 +28,6 @@ This page documents plans for the FEMB test stand software.
 ##Database variables
 
 - For each FEMB, ADC ASIC, and FE ASIC: serial number, revision number
-- For each ADC ASIC channel test: linear fit values, chi^2 value for fit, pedestal value, temperature of test?, date time of test?
-- For each FE ASIC channel test: gain setting, peaking time setting, collection/non-collection mode flag, AC/DC coupling flag, temperature of test?, date time of test?, measured gain, RMS noise
+- For each ADC ASIC channel test: linear fit values, chi^2 value for fit, pedestal value, temperature of test?, date time of test?, python package versions for test?
+- For each FE ASIC channel test: gain setting, peaking time setting, collection/non-collection mode flag, AC/DC coupling flag, temperature of test?, date time of test?, measured gain, RMS noise, python package versions for test?
 - For each FEMB: ADC ASICs and FE ASICs populated on the board
