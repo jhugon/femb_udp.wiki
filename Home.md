@@ -2,7 +2,7 @@
 
 This page documents plans for the FEMB test stand software.
 
-##Brian Kirby's task list:
+##Brian's task list:
 
 1. list a few simple “strawman” measurements that can be done with the current test setups to develop the database interface (basic noise or FE-ASIC gain measurements are obvious examples)
 
@@ -14,7 +14,7 @@ This page documents plans for the FEMB test stand software.
 
 1. define a placeholder database schema, post somewhere public for comment
 
-1. create the actual databases: I'd suggest making it easy to have local “test” databases for each test stand while setting up a more official database server at BNL/Fermilab, ideally the interface would look the same for the person running the test stand
+1. create the actual databases: I'd suggest making it easy to have local “test” databases for each test stand while setting up a more official database server at BNL/Fermilab, ideally the interface would look the same for the person running the test stand. *Brett: Easily use a SQLite file for local testing. Just changed DB URL to production server when time comes*
 
 ##Database variables
 
