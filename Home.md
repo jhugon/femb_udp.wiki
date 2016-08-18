@@ -31,3 +31,11 @@ Make python repositories proper python packages and upload releases to PyPI, to 
 - For each ADC ASIC channel test: linear fit values, chi^2 value for fit, pedestal value, temperature of test?, date time of test?, python package versions for test?
 - For each FE ASIC channel test: gain setting, peaking time setting, collection/non-collection mode flag, AC/DC coupling flag, temperature of test?, date time of test?, measured gain, RMS noise, python package versions for test?
 - For each FEMB: ADC ASICs and FE ASICs populated on the board
+
+##For Remote Operation of Test Stands
+
+Put entries in the elog if you want to power things on/off remotely:
+
+http://dbweb5.fnal.gov:8080/ECL/sbnd/E/index
+
+ADC test stand machine: 130.199.21.232
