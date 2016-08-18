@@ -20,5 +20,5 @@ This page documents plans for the FEMB test stand software.
 
 - For each FEMB, ADC ASIC, and FE ASIC: serial number, revision number
 - For each ADC ASIC channel test: linear fit values, chi^2 value for fit, pedestal value, temperature of test?, date time of test?
-- For each FE ASIC channel test: gain setting, peaking time setting, collection/non-collection mode flag, AC/DC coupling flag, temperature of test?, date time of test?, measured gain?, RMS noise?
+- For each FE ASIC channel test: gain setting, peaking time setting, collection/non-collection mode flag, AC/DC coupling flag, temperature of test?, date time of test?, measured gain, RMS noise
 - For each FEMB: ADC ASICs and FE ASICs populated on the board
