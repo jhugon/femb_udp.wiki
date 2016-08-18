@@ -1,0 +1,24 @@
+#FEMB Test Stand Software Page
+
+This page documents plans for the FEMB test stand software.
+
+##Brian Kirby's task list:
+
+1. list a few simple “strawman” measurements that can be done with the current test setups to develop the database interface (basic noise or FE-ASIC gain measurements are obvious examples)
+
+1. define how the measurement is performed ie data collected by python scripts called from the command line or GUI, an artDAQ module, the LabView DAQ etc
+
+1. implement, commit and document the measurement method (using user or DUNE git accounts, PyPI if desired)
+
+1. define the interface between the test stand measurement process and database, using SQLalchemy seems the popular choice
+
+1. define a placeholder database schema, post somewhere public for comment
+
+1. create the actual databases: I'd suggest making it easy to have local “test” databases for each test stand while setting up a more official database server at BNL/Fermilab, ideally the interface would look the same for the person running the test stand
+
+##Database variables
+
+- For each FEMB, ADC ASIC, and FE ASIC: serial number, revision number
+- For each ADC ASIC channel test: linear fit values, chi^2 value for fit, pedestal value, temperature of test?, date time of test?
+- For each FE ASIC channel test: gain setting, peaking time setting, collection/non-collection mode flag, AC/DC coupling flag, temperature of test?, date time of test?, measured gain?, RMS noise?
+- For each FEMB: ADC ASICs and FE ASICs populated on the board
