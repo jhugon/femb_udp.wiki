@@ -4,10 +4,10 @@ This page documents plans for the FEMB test stand software.
 
 ##Planned repositories:
 
-- Repo for C code to readout the hardware
-- Repo for essential core python validation code
-- Repo for other python code for testing
-- Repo for LabView DAQ
+- femb_c: Repo for C code to readout the hardware
+- femb_python: Repo for essential core python validation code
+- femb_python_test: Repo for other python code for testing
+- femb_labview: Repo for LabView DAQ
 
 Make python repositories proper python packages and upload releases to PyPI, to make sure we know what version of the software was used for a test.
 
